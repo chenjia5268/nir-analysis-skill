@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use NIR-analysis, please cite the version used in your work."
+title: "NIR-analysis: a domain-specific skill for near-infrared spectral analysis"
+version: 1.0.0
+type: software
+authors:
+  - name: "Jia Chen"
+license: MIT
+keywords:
+  - near-infrared spectroscopy
+  - chemometrics
+  - spectral preprocessing
+  - classification
+  - regression
+  - agent skill
+abstract: "A domain-specific Agent Skill that translates researcher-defined near-infrared spectral-analysis tasks into validation-aware chemometric workflows."
+

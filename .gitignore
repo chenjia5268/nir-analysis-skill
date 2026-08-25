@@ -1,0 +1,32 @@
+# Publish only the portable Skill and repository metadata.
+/*
+
+!/.agents/
+!/.agents/skills/
+!/.agents/skills/nir-analysis/
+!/.agents/skills/nir-analysis/**
+/.agents/skills/nir-analysis/IMPORT_GUIDE.md
+!/.github/
+!/.github/workflows/
+!/.github/workflows/1_python-tests.yml
+!/.gitignore
+!/LICENSE
+!/README.md
+!/CITATION.cff
+!/requirements.txt
+!/requirements-dev.txt
+
+# Python-generated files inside the Skill.
+**/__pycache__/
+**/*.py[cod]
+**/.pytest_cache/
+**/.coverage
+**/htmlcov/
+
+# Local environments and editor files.
+**/.venv/
+**/venv/
+**/.idea/
+**/.vscode/
+**/.DS_Store
+**/Thumbs.db

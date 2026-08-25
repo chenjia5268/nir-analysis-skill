@@ -1,0 +1,4 @@
+interface:
+  display_name: "Adaptive NIR Analysis"
+  short_description: "Analyze NIR spectra with adaptive method choices"
+  default_prompt: "Use $nir-analysis to inspect my spectral data and run a scientifically valid analysis at my preferred interaction cadence."
