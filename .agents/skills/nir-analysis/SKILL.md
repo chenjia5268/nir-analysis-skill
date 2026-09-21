@@ -81,8 +81,19 @@ If reflectance is converted to absorbance, first confirm whether reflectance is 
 ### 1. Choose the analytical task
 
 Establish regression, classification, exploratory/unsupervised analysis, anomaly detection, or preprocessing-only export. In guided mode present the choices; otherwise infer only when the target and intent are unambiguous. For supervised work, establish the response or class and verify label quality and sample counts.
-
 ### 2. Choose calibration/test splitting and optimization objective
+
+#### Validation-structure check
+
+Before dataset partitioning or supervised model optimisation, inspect the classification labels, sample identifiers and available source-batch metadata. Confirm the experimental units and grouping semantics with the researcher when necessary.
+
+For classification, examine the number of independent source batches per class and assess whether the intended validation strategy can preserve all target classes in the training folds.
+
+If source-batch metadata are unavailable, report that batch-level independence cannot be assessed and request clarification. If researcher-confirmed metadata show that each class corresponds to a single source batch, identify complete class–batch confounding and report that batch-independent closed-set classification validation is infeasible.
+
+Record- or subsample-level stratified validation may proceed only after explicit researcher confirmation. When related-measurement groups are known, keep them together in the split. When batch structure remains unconfirmed, report the resulting performance as internal record-level closed-set discrimination, with batch-level independence unassessed; when one source batch per class is confirmed, report it as within-batch discrimination.
+
+Save the diagnostic findings, validation scope, researcher confirmation and selected strategy before model development.
 
 Consider applicable library choices: Kennard-Stone, SPXY, random split, target-bin stratification, spectral-cluster stratification, or Venetian-blinds cross-validation. Explain or record whether each uses `X`, `y`, randomness, or stratification, then choose according to the current cadence.
 
