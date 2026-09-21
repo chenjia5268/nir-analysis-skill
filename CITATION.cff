@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use NIR-analysis, please cite the version used in your work."
 title: "NIR-analysis: a domain-specific skill for near-infrared spectral analysis"
-version: 1.0.0
+version: 1.1.0
 type: software
 authors:
   - name: "Jia Chen"

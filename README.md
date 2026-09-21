@@ -4,6 +4,15 @@ NIR-analysis is a domain-specific Agent Skill for near-infrared (NIR) spectral a
 
 It is a workflow implementation rather than a new chemometric algorithm. Researchers define the analytical question, candidate methods, parameter-search ranges and evaluation criteria; the Skill then helps inspect data, execute the specified analyses and generate traceable figures and tables.
 
+## What's new
+
+### v1.1.0
+
+- Added a pre-modelling validation-structure check for classification tasks.
+- When source-batch metadata are unavailable or insufficient, the Skill requests clarification rather than inferring batch relationships from spectra or class labels.
+- When confirmed metadata show that each class originates from a single source batch, the Skill identifies class–batch confounding and states that batch-independent closed-set classification validation is infeasible.
+- Clarified the reporting scope for record- or subsample-level stratified validation.
+
 ## Scope
 
 The Skill supports NIR classification, regression and exploratory analysis, including:
